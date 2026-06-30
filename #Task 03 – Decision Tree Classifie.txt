@@ -1,0 +1,64 @@
+# Task 03 – Decision Tree Classifier (Bank Marketing Dataset)
+
+## 📌 Objective
+
+The objective of this project is to build a **Decision Tree Classification** model to predict whether a customer will subscribe to a bank term deposit based on the **Bank Marketing Dataset**. This project demonstrates the complete machine learning workflow, from data preprocessing to model evaluation.
+
+## 🛠️ Tools & Technologies
+
+* Python
+* Pandas
+* NumPy
+* Scikit-learn
+* Jupyter Notebook
+
+## 📊 Project Overview
+
+In this project, I:
+
+* Loaded and explored the Bank Marketing Dataset.
+* Cleaned and preprocessed the data.
+* Encoded categorical variables for machine learning.
+* Split the dataset into training and testing sets.
+* Built a Decision Tree Classifier using Scikit-learn.
+* Trained and tested the model.
+* Evaluated model performance using accuracy and classification metrics.
+
+## 🚀 Machine Learning Workflow
+
+1. Data Loading
+2. Data Preprocessing
+3. Feature Encoding
+4. Train-Test Split
+5. Model Training
+6. Prediction
+7. Model Evaluation
+
+## 📈 Key Learnings
+
+* Understanding supervised machine learning concepts.
+* Data preprocessing and feature engineering techniques.
+* Building and training a Decision Tree Classifier.
+* Evaluating model performance using classification metrics.
+* Applying machine learning to solve real-world business problems.
+
+## 📂 Project Structure
+
+```text
+Task-03/
+├── Task03_Decision_Tree_Classifier.ipynb
+├── bank.csv
+├── README.md
+└── output/
+    ├── decision_tree.png
+    ├── confusion_matrix.png
+    └── model_results.png
+```
+
+## 🎯 Outcome
+
+This project provided hands-on experience in developing a classification model using the Decision Tree algorithm. It strengthened my understanding of the end-to-end machine learning pipeline, including data preprocessing, model training, prediction, and evaluation.
+
+---
+
+**Internship:** SkillCraft Technology – Data Science Internship
